@@ -34,8 +34,14 @@ Add a "The Venue" section to my DevConf 2026 conference landing page between the
 
 **Layout**
 
-- Two columns on desktop — left card with Moscone Center West, San Francisco address, March 12–14 2026 dates, 4 bullet highlights (keynote hall, workshop labs, networking lounge, transit access), and a "Get Directions" button.
+- Two columns on desktop — left card with Moscone Center West, San Francisco address, March 12-14 2026 dates, 4 bullet highlights (keynote hall, workshop labs, networking lounge, transit access), and a "Get Directions" button.
 - Right column: two stacked cards for "Getting There" (BART/Muni/Caltrain/parking) and "Stay Nearby" (3 hotels with distances).
 - One dark card like my Pro pricing card.
 - Stack to single column on mobile.
 - No Lorem Ipsum — use real, unique copy relevant to a developer conference.
+
+---
+
+## 5. Parallax Venue Banner (Moscone image) - I further instructed
+
+There is a moscone centre image at `assets/moscone.jpg`. Add it as a parallax band between "The Venue" title and the venue cards — below the heading section, above the card grid. Be creative, match the existing DevConf vibes (hero gradient, navy `#0d1b2a`, accent blue `#1d4ed8` / `#93c5fd`, DM Sans). HTML5 + CSS3 only — use `background-attachment: fixed` for the parallax effect, no JavaScript. Include a short overlay caption (venue name + location). Update this file accordingly.
