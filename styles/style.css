@@ -116,7 +116,8 @@ nav {
 	color: #ffffff99;
 }
 
-.speakers {
+.speakers,
+.deal {
 	max-width: 1200px;
 	margin: 0 auto;
 }
@@ -172,3 +173,102 @@ nav {
 	font-size: 12px;
 }
 
+.deal_card_container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 25px;
+}
+
+.deal_card {
+	border: 2px solid #00000037;
+	padding: 60px 40px;
+	border-radius: 16px;
+
+	display: flex;
+	justify-content: start;
+	align-items: start;
+	flex-direction: column;
+
+	flex: 1;
+}
+
+.deal_text {
+	text-align: center;
+	margin: 80px 0;
+}
+
+.deal_text_main {
+	font-size: 3.5rem;
+	font-weight: 800;
+	letter-spacing: -3px;
+}
+
+.deal_text_sub {
+	color: #000000b7;
+	font-weight: 600;
+	margin-top: 10px;
+}
+
+.deal_type {
+	color: #0000009c;
+	font-weight: 600;
+}
+
+.deal_type_sub {
+	color: #00000061;
+}
+
+.deal_price {
+	font-weight: 800;
+	font-size: 3rem;
+}
+
+hr {
+	margin: 20px 0;
+	width: 100%;
+}
+
+.deal_btn {
+	width: 100%;
+	border: 1px solid black;
+	text-align: center;
+
+	padding: 10px 30px;
+	margin-top: 40px;
+	border-radius: 8px;
+	font-weight: 600;
+
+	box-sizing: border-box;
+}
+
+#pro_card{
+	background-color: #0D1B2A;
+	color: #ffffffcc;
+}
+
+#pro_type{
+	color: #93C5FD;
+}
+
+#pro_sub{
+	color: #ffffff80;
+}
+
+#pro_btn{
+	background-color: #1d4ed8;
+	color: white;
+	border: 1px solid transparent;
+}
+
+#pro_price{
+	color: white;
+}
+
+#team{
+	background-color: #F8F9FB;
+}
+
+li{
+	margin-top: 5px;
+}
