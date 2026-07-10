@@ -1,8 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
 
 body {
 	font-family: "DM Sans", sans-serif;
 	scroll-behavior: smooth;
+	box-sizing: border-box;
 
 	padding: 0;
 	margin: 0;
@@ -33,7 +34,7 @@ nav {
 }
 
 .logo_text {
-	font-weight: 600;
+	font-weight: 800;
 }
 
 .links {
@@ -45,7 +46,8 @@ nav {
 }
 
 .links a:hover {
-	font-weight: 600;
+	font-weight: 800;
+	letter-spacing: -1px;
 }
 
 .register_btn {
@@ -64,6 +66,8 @@ nav {
 	border: 2px solid black;
 	background-color: white;
 	color: black;
+
+	transition: 0.2s ease-in-out;
 }
 
 .hero {
@@ -103,7 +107,7 @@ nav {
 
 .hero_bold {
 	font-size: 3.5rem;
-	font-weight: 600;
+	font-weight: 800;
 	letter-spacing: -2px;
 	margin-bottom: 10px;
 }
@@ -111,3 +115,60 @@ nav {
 .hero_info {
 	color: #ffffff99;
 }
+
+.speakers {
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+.speaker_card {
+	border: 2px solid #00000033;
+	max-width: 100%;
+	border-radius: 16px;
+	overflow: hidden;
+}
+
+.speaker_card:hover {
+	border: 2px solid #00000085;
+}
+
+.speaker_container {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+
+	gap: 35px;
+}
+
+.speaker_img {
+	width: 100%;
+}
+
+.card_text {
+	padding: 30px;
+	font-weight: 800;
+}
+
+.meet {
+	font-size: 3.5rem;
+	font-weight: 800;
+	letter-spacing: -2px;
+	text-align: center;
+	margin: 50px 0;
+}
+
+.speaker_specialty {
+	color: #1d4ed8;
+	font-size: 12px;
+}
+
+.speaker_name {
+	font-size: 20px;
+	margin: 6px 0;
+}
+
+.speaker_role {
+	color: #00000099;
+	font-weight: 600;
+	font-size: 12px;
+}
+
