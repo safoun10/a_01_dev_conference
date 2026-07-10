@@ -42,6 +42,6 @@ Add a "The Venue" section to my DevConf 2026 conference landing page between the
 
 ---
 
-## 5. Parallax Venue Banner (Moscone image) - I further instructed
+## 5. Parallax Venue Banner (Moscone image) - I further instructed with a new photo
 
 There is a moscone centre image at `assets/moscone.jpg`. Add it as a parallax band between "The Venue" title and the venue cards — below the heading section, above the card grid. Be creative, match the existing DevConf vibes (hero gradient, navy `#0d1b2a`, accent blue `#1d4ed8` / `#93c5fd`, DM Sans). HTML5 + CSS3 only — use `background-attachment: fixed` for the parallax effect, no JavaScript. Include a short overlay caption (venue name + location). Update this file accordingly.

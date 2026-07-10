@@ -296,24 +296,27 @@ li {
 }
 
 .venue_parallax {
-	width: 100vw;
-	margin-left: calc(50% - 50vw);
-	margin-bottom: 50px;
-	min-height: 340px;
+	width: 1200px;
+	margin: 0 auto;
+	margin-bottom: 25px;
+	min-height: 450px;
 	display: flex;
 	justify-content: center;
 	align-items: center;
 
+	border-radius: 16px;
+
 	background-image:
 		linear-gradient(
 			to top right,
-			#0d1b2ae6 0%,
-			#0d1b2a99 40%,
-			#00000040 100%
+			#0d1b2a 0%,
+			#0d1b2a99 50%,
+			#000000 100%
 		),
 		url("../assets/moscone.jpg");
+
 	background-size: cover;
-	background-position: center 35%;
+	background-position: center;
 	background-attachment: fixed;
 	background-repeat: no-repeat;
 
@@ -460,36 +463,36 @@ footer {
 	margin-top: 100px;
 }
 
-.footer_text{
+.footer_text {
 	max-width: 1200px;
 	margin: 0 auto;
 	color: white;
 }
 
-.social{
+.social {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
 }
 
-.copy{
+.copy {
 	text-align: center;
 	margin-top: 30px;
 	color: #ffffff73;
 }
 
-.social_links{
+.social_links {
 	display: flex;
 	justify-content: center;
 	align-items: center;
 	gap: 10px;
 }
 
-.social_logo{
+.social_logo {
 	width: 25px;
 }
 
-.social_block{
+.social_block {
 	display: flex;
 	justify-content: center;
 	align-items: center;
