@@ -119,7 +119,8 @@ nav {
 }
 
 .speakers,
-.deal {
+.deal,
+.venue {
 	max-width: 1200px;
 	margin: 0 auto;
 }
@@ -273,6 +274,118 @@ hr {
 
 li {
 	margin-top: 5px;
+}
+
+.venue_text {
+	text-align: center;
+	margin: 80px 0;
+}
+
+.venue_text_main {
+	font-size: 3.5rem;
+	font-weight: 800;
+	letter-spacing: -3px;
+}
+
+.venue_text_sub {
+	color: #00000073;
+	font-weight: 600;
+	margin-top: 10px;
+}
+
+.venue_container {
+	display: flex;
+	gap: 25px;
+	align-items: stretch;
+}
+
+.venue_card {
+	border: 2px solid #00000033;
+	border-radius: 16px;
+	padding: 40px;
+	flex: 1;
+}
+
+.venue_card:hover {
+	border: 2px solid #00000085;
+}
+
+.venue_card_main {
+	padding: 60px 40px;
+	display: flex;
+	flex-direction: column;
+}
+
+.venue_side {
+	display: flex;
+	flex-direction: column;
+	gap: 25px;
+	flex: 1;
+}
+
+.venue_label {
+	color: #1d4ed8;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.venue_label_light {
+	color: #93c5fd;
+}
+
+.venue_name {
+	font-size: 1.75rem;
+	font-weight: 800;
+	margin: 8px 0 6px;
+}
+
+.venue_address,
+.venue_dates {
+	color: #00000099;
+	font-weight: 600;
+	font-size: 14px;
+}
+
+.venue_dates {
+	margin-top: 4px;
+}
+
+.venue_info_title {
+	font-size: 1.25rem;
+	font-weight: 800;
+	margin: 8px 0 4px;
+}
+
+.venue_info_light {
+	color: white;
+}
+
+.venue_card_dark {
+	background-color: #0d1b2a;
+	color: #ffffffcc;
+}
+
+.venue_card_dark .venue_address,
+.venue_card_dark li {
+	color: #ffffff99;
+}
+
+.venue_btn {
+	width: 100%;
+	border: 1px solid black;
+	text-align: center;
+	padding: 10px 30px;
+	margin-top: 40px;
+	border-radius: 8px;
+	font-weight: 600;
+	box-sizing: border-box;
+}
+
+.venue_btn:hover {
+	background-color: #1d4ed8;
+	color: white;
+	border: 1px solid transparent;
+	transition: 0.2s ease-in-out;
 }
 
 footer {
